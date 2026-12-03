@@ -65900,7 +65900,7 @@ $2(a,b){var s,r,q,p,o
 if(a==null||b==null)return
 s=A.ra(a)
 r=A.ra(b)
-if(r===0&&s>0)r=1440
+if(r===0)r=1440
 if(r<=s)return
 for(q=this.a,p=this.b,o=this.c;s+q<=r;){p.push(B.c.c9(B.e.j(B.e.aS(s,60)),2,"0")+":"+B.c.c9(B.e.j(B.e.a4(s,60)),2,"0"))
 s+=o}},

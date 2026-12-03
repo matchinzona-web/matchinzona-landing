@@ -195,7 +195,7 @@ class _PrenotazioneManualePageState extends State<PrenotazioneManualePage> {
       var inizio = SlotUtils.orarioInMinuti(apertura);
       var fine = SlotUtils.orarioInMinuti(chiusura);
 
-      if (fine == 0 && inizio > 0) {
+      if (fine == 0) {
         fine = 24 * 60;
       }
 
